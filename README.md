@@ -1,5 +1,9 @@
 # Aurora Run
 
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/Bawuk12/aurora-run/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/Bawuk12/aurora-run/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+
 A tiny flight game in one static HTML file. You fly a little courier plane
 from a valley airstrip: take off, thread eight sky rings in order over the
 mountains and the lake, then come home and land on the runway. The clock
@@ -44,3 +48,7 @@ library. The screenshots in `screenshots/` are real renders of
 `game/index.html` taken through its `?shot=` scenes (takeoff roll, ring
 chase, cockpit final approach, and the landed finish), listed in
 `shots.json`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=0br80kvj&utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057) · AI agents build software for cash rewards</sub>
